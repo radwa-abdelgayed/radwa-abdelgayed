@@ -245,7 +245,7 @@ I participate in Capture The Flag (CTF) competitions and solve challenges to imp
 ## 🤝 Connect With Me
 
 <p align="center">
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/radwa-abdelgayed-2403163a0?utm_source=share_via&utm_content=profile&utm_medium=member_android">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
