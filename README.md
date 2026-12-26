@@ -158,13 +158,13 @@ I participate in Capture The Flag (CTF) competitions and solve challenges to imp
 - Participated with **Professional Guessers**.
 - Team Ranking: **50th out of 748 teams**.
 - Top **6.7%** of participating teams.
-- Personal contribution: 14 challenges and 685 points (recorded individual progress).
+- Personal contribution: 6 challenges and 325 points (recorded individual progress).
 
 **NULL ORIGIN 2026**
 - Participated with **Professional Guessers**.
 - Team Score: **5560 points**.
 - Team Ranking: **109th**.
-- Solved a Web challenge during the competition.
+  
 
 ### 🌐 CTF Platforms & Learning Environments
 
