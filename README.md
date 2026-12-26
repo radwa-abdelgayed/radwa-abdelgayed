@@ -169,7 +169,7 @@ I participate in Capture The Flag (CTF) competitions and solve challenges to imp
 ### 🌐 CTF Platforms & Learning Environments
 
 <p>
-<img src="https://img.shields.io/badge/CyberTalents-CTF-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CyberTalents-blue?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CryptoHack-Cryptography-purple?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/PicoCTF-CTF-black?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/TryHackMe-Cybersecurity-red?style=for-the-badge"/>
