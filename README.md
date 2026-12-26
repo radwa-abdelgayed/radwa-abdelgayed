@@ -170,11 +170,11 @@ I participate in Capture The Flag (CTF) competitions and solve challenges to imp
 
 <p>
 <img src="https://img.shields.io/badge/CyberTalents-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CryptoHack-Cryptography-purple?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PicoCTF-CTF-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TryHackMe-Cybersecurity-red?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OverTheWire-Linux-yellow?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CTFtime-CTF-gray?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CryptoHack-purple?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PicoCTF-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TryHackMe-red?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OverTheWire-yellow?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CTFtime-gray?style=for-the-badge"/>
 </p>
 
 - [CyberTalents](https://cybertalents.com/)
