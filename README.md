@@ -188,27 +188,6 @@ I participate in Capture The Flag (CTF) competitions and solve challenges to imp
 
 ## 📂 Projects & Security Writeups
 
-### 🎓 Academic Project
-
-**Skincare & Pharmacy Demand Analysis**
-
-- An academic team project focused on skincare and pharmacy product demand.
-- Responsible for the **Demand Analysis** part.
-- Analyzed product demand and sales data.
-- Worked with SQL Server and Python-based analysis.
-- Contributed to extracting demand insights from product data.
-
-### 📝 Security Writeups
-
-**OverTheWire – Bandit**
-- Organizing and documenting Bandit challenge solutions.
-- Explaining Linux commands and problem-solving approaches.
-- Recording key concepts and lessons learned.
-
-**CTF Writeups**
-- Documenting challenge-solving approaches.
-- Exploring Web, Cryptography, Digital Forensics, and Misc challenges.
-- Sharing technical insights and learning notes.
 
 ---
 
