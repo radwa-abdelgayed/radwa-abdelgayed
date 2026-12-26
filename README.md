@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Radwa Abdelgayed Nair 👋</h1>
+<h1 align="center">Hi there, I'm Radwa Abdelgayed  👋</h1>
 
 <h3 align="center">
 Cybersecurity Student | Aspiring Penetration Tester | CTF Player
@@ -16,7 +16,7 @@ Cybersecurity Student | Aspiring Penetration Tester | CTF Player
 
 ## 👩‍💻 About Me
 
-I'm Radwa Abdelgayed Nair, a Cybersecurity student at **Sohag National University**, passionate about cybersecurity, penetration testing, and understanding how systems work and how vulnerabilities can be identified and analyzed.
+I'm Radwa Abdelgayed , a Cybersecurity student at **Sohag National University**, passionate about cybersecurity, penetration testing, and understanding how systems work and how vulnerabilities can be identified and analyzed.
 
 - 🎓 Cybersecurity Student at Sohag National University.
 - 🏅 First-year academic achievement: Excellent grade and 6th place in my department.
