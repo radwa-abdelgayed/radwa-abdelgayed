@@ -16,7 +16,7 @@ Cybersecurity Student | Aspiring Penetration Tester | CTF Player
 
 ## 👩‍💻 About Me
 
-I'm Radwa Abdelgayed Nair, a Cybersecurity student at Sohag National University, passionate about understanding how systems work, identifying vulnerabilities, and exploring the world of offensive security.
+I'm Radwa Abdelgayed , a Cybersecurity student at Sohag National University, passionate about understanding how systems work, identifying vulnerabilities, and exploring the world of offensive security.
 
 - 🔐 Interested in Penetration Testing and Red Teaming.
 - 🌐 Exploring Web Application Security and vulnerabilities.
