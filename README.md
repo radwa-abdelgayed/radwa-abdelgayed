@@ -5,10 +5,6 @@ Cybersecurity Student | Aspiring Penetration Tester | CTF Player
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Exploring+the+World+of+Cybersecurity;Learning+Red+Teaming;Web+Application+Security;Cryptography+%26+Digital+Forensics;Capture+The+Flag+Player" />
-</p>
-
-<p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" width="350"/>
 </p>
 
